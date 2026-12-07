@@ -6,6 +6,9 @@
 <a href="https://syedhissamkazmi.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-111827?style=for-the-badge&logo=cloudflarepages&logoColor=F38020" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/syed-hissam-kazmi"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/SyedHissamKazmi"><img src="https://img.shields.io/badge/GITHUB-Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://syedhissamkazmi.pages.dev/resume.html">
+  <img src="https://img.shields.io/badge/View-Resume-176B87?style=for-the-badge" />
+</a>
 </p>
 
 **Web Development · AI Applications · Business Automation**
