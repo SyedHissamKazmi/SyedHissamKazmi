@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Syed Hissam Kazmi — Digital Solutions</title>
+<desc id="d">Professional dark navy banner for web development, AI applications and business automation.</desc>
+<defs>
+ <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#14243b"/></linearGradient>
+ <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#35b9e9"/><stop offset="1" stop-color="#8b9cf7"/></linearGradient>
+ <pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a9c1df" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#b)"/><rect width="1200" height="340" rx="22" fill="url(#p)"/>
+<path d="M810 70L920 125L1040 70L1120 150L1040 245L920 205L810 270M920 125V205M1040 70V245" fill="none" stroke="url(#a)" stroke-width="2" opacity=".65"/>
+<g fill="url(#a)"><circle cx="810" cy="70" r="5"/><circle cx="920" cy="125" r="7"/><circle cx="1040" cy="70" r="5"/><circle cx="1120" cy="150" r="6"/><circle cx="1040" cy="245" r="5"/><circle cx="920" cy="205" r="6"/><circle cx="810" cy="270" r="5"/></g>
+<rect x="66" y="62" width="4" height="210" rx="2" fill="url(#a)"/>
+<text x="96" y="125" fill="#f0f5fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Syed Hissam Kazmi</text>
+<text x="98" y="176" fill="#c7d5e6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Independent Digital Solutions Developer</text>
+<text x="98" y="220" fill="#91a6c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Web development  /  AI applications  /  Business automation</text>
+<text x="98" y="260" fill="#91a6c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">Turning business requirements into practical, maintainable software.</text>
+<path d="M98 286H360" stroke="url(#a)" stroke-width="3" stroke-linecap="round"/>
+</svg>
