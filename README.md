@@ -130,10 +130,17 @@ For website audits, I distinguish observed issues from assumptions and prioritiz
 
 If you have a business website, catalogue, workflow or software problem that needs attention, I’m open to discussing the requirement and suggesting a realistic scope.
 
-**Portfolio and services:** [syedhissamkazmi.pages.dev](https://syedhissamkazmi.pages.dev/)  
-**LinkedIn:** [linkedin.com/in/syed-hissam-kazmi](https://www.linkedin.com/in/syed-hissam-kazmi)  
-**GitHub:** [github.com/SyedHissamKazmi](https://github.com/SyedHissamKazmi)
-
+<p align="center">
+  <a href="https://syedhissamkazmi.pages.dev/" title="Portfolio — syedhissamkazmi.pages.dev">
+    <img src="./assets/badge-portfolio.svg" height="48" alt="Portfolio — syedhissamkazmi.pages.dev">
+  </a>
+  <a href="https://www.linkedin.com/in/syed-hissam-kazmi" title="LinkedIn — syed-hissam-kazmi">
+    <img src="./assets/badge-linkedin.svg" height="48" alt="LinkedIn — syed-hissam-kazmi">
+  </a>
+  <a href="https://github.com/SyedHissamKazmi" title="GitHub — SyedHissamKazmi">
+    <img src="./assets/badge-github.svg" height="48" alt="GitHub — SyedHissamKazmi">
+  </a>
+</p>
 ---
 
 <div align="center">
